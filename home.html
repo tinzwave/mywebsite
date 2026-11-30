@@ -3,90 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JON FURNITURE · Building Integrity, Delivering Excellence</title>
-  <!-- Google Fonts -->
+  <title>Bram Motors | Premium Car Dealership</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
-  <!-- Font Awesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="home.css">
 </head>
 <body>
-  <!-- Top Bar / Header -->
   <header>
-    <div class="header-left">
-      <a href="#" class="skip-link">Skip to content</a>
-      <div class="logo">
-        <span class="logo-text">JON</span>
-        <span class="logo-sub">FURNITURE</span>
-      </div>
-    </div>
-
+<div class="logo-container">
+  <img src="images/Bram logo.png" alt="Bram Motors logo">
+</div>
     <nav>
       <ul>
-        <li><a href="#" class="active">Products</a></li>
-        <li><a href="#">Why Us</a></li>
-        <li><a href="#">How It Works</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Our Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-
-    <div class="header-right">
-      <a href="tel:08078401069" class="phone-btn">
-        <i class="fas fa-phone-alt"></i> 0807840 1069
-      </a>
+    <div class="signupbtn">
+      <button><i class="fas fa-user-plus"></i> Sign Up</button>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero-section">
+    <!-- HERO WITH BACKGROUND VIDEO -->
+    <section class="video-hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="images/photo 01.avif">
+        <source src="https://cdn.coverr.co/videos/coverr-a-luxury-car-driving-on-a-road-1573/1080p.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
       <div class="hero-content">
-        <h1>
-          Building<br>
-          Integrity,<br>
-          <span class="highlight">Delivering</span><br>
-          Excellence.
-        </h1>
-        <p>Doors, aluminium windows & sliding doors, WC, wall decoration and SPC flooring — quality products, professionally installed, at prices that make sense.</p>
-        
-        <div class="hero-actions">
-          <button class="btn-primary">Explore Products <i class="fas fa-arrow-right"></i></button>
-          <button class="btn-outline"><i class="fab fa-whatsapp"></i> Get a Quote on WhatsApp</button>
-        </div>
-
-        <div class="hero-features">
-          <div class="feature"><i class="fas fa-check-circle"></i> Quality Products</div>
-          <div class="feature"><i class="fas fa-check-circle"></i> Professional Installation</div>
-          <div class="feature"><i class="fas fa-check-circle"></i> Affordable Prices</div>
-        </div>
-      </div>
-
-      <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Modern home exterior with large windows">
-        <div class="image-tag">
-          <i class="fas fa-tools"></i> SUPPLY + INSTALL <br><strong>Professional Installation</strong>
+        <span class="hero-badge">Drive the extraordinary</span>
+        <h1>Where Performance<br>Meets Prestige</h1>
+        <p>Discover a curated collection of luxury, performance, and classic vehicles—each backed by our 150-point certification and lifetime concierge support.</p>
+        <div class="hero-buttons">
+          <button class="primary-btn"><a href="service.html">Explore Inventory <i class="fas fa-arrow-right"></i></a></button>
+          <button class="secondary-btn"><a href="contact.html">Book a Test Drive</a></button>
         </div>
       </div>
     </section>
+
+    <!-- ABOUT TEASER -->
+    <section class="about-section">
+      <div class="about-text">
+        <span class="section-tag">Our philosophy</span>
+        <h2>Creating drivers for life, not just customers</h2>
+        <p>At Bram Motors, we believe the transaction is only the beginning. From your first consultation to years of ownership, our dedicated advisors ensure every detail—financing, delivery, servicing—flows as one seamless experience.</p>
+        <button class="outline-btn"><a href="about.html">Our story <i class="fas fa-chevron-right"></i></a></button>
+      </div>
+      <div class="about-image">
+        <img src="images/photo 01.avif" alt="Luxury vehicle showcase">
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="service-section">
+      <div class="section-header">
+        <span class="section-tag">What we offer</span>
+        <h2>Tailored automotive services</h2>
+        <p>From acquisition to aftercare, we provide a complete ownership ecosystem.</p>
+      </div>
+      <div class="service-container">
+        <div class="service-card">
+          <div class="card-img">
+            <img src="images/photo 01.avif" alt="Premium vehicle selection">
+          </div>
+          <h3><a href="service.html">Premium Sales</a></h3>
+          <p>Hand-picked luxury and performance vehicles, each inspected and certified to meet our rigorous standards.</p>
+          <a href="service.html" class="card-link">View inventory <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="card-img">
+            <img src="images/photo 02.avif" alt="Flexible financing">
+          </div>
+          <h3><a href="service.html">Flexible Financing</a></h3>
+          <p>Tailored finance and lease structures designed around your lifestyle, with transparent terms and dedicated advisors.</p>
+          <a href="service.html" class="card-link">Explore options <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="card-img">
+            <img src="images/photo 03.avif" alt="Elite aftercare">
+          </div>
+          <h3><a href="service.html">Elite Aftercare</a></h3>
+          <p>Dedicated service plans, maintenance, and concierge support to keep you on the road—and enjoying every mile.</p>
+          <a href="service.html" class="card-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+      <div class="trust-item"><i class="fas fa-star"></i> 5-Star Rated Dealership</div>
+      <div class="trust-item"><i class="fas fa-shield-alt"></i> 150-Point Inspection</div>
+      <div class="trust-item"><i class="fas fa-clock"></i> 24/7 Concierge Support</div>
+    </div>
   </main>
 
-  <!-- You can add more sections here (About, Services, etc.) but the screenshot only shows the hero -->
-
   <footer>
-    <div class="footer-brand">
-      <div class="logo">
-        <span class="logo-text">JON</span>
-        <span class="logo-sub">FURNITURE</span>
+    <div class="footer-content">
+      <p>&copy; 2024 Bram Motors. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
       </div>
-      <p>&copy; 2024 JON Furniture. All rights reserved.</p>
-    </div>
-    <div class="socials">
-      <i class="fab fa-facebook-f"></i>
-      <i class="fab fa-instagram"></i>
-      <i class="fab fa-twitter"></i>
     </div>
   </footer>
 </body>
 </html>
+
